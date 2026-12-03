@@ -6,7 +6,6 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @lina342434 | API | EL Haddaji Lina |
 | @Lucaju13 | Plateforme | Lucas Canjale Junior |
-| @cheikhdou40 | CI & Ops | Cheikh Dieng |
+| @cheikhdou40 | Worker, CI & Ops | Cheikh Dieng |

@@ -1,23 +1,23 @@
 # Propriétaires de code : chaque dossier appartient à un rôle.
 # Séquence 0 : chacun remplace SON placeholder par son login GitHub (dans sa propre PR).
-# Équipe de 3 : la même personne remplace @LOGIN_INFRA et @cheikhdou40.
+# Équipe de 3 : la même personne remplace @Lucaju13 et @cheikhdou40.
 
 # Rôle 1 — API
 /api/                    @lina342434
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @cheikhdou40
 
 # Rôle 3 — Plateforme
-/infra/                  @LOGIN_INFRA
-/compose.yml             @LOGIN_INFRA
-/stack.yml               @LOGIN_INFRA
+/infra/                  @Lucaju13
+/compose.yml             @Lucaju13
+/stack.yml               @Lucaju13
 
 # Rôle 4 — CI & Ops
 /.github/workflows/      @cheikhdou40
 /observability/          @cheikhdou40
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @cheikhdou40
-/tests/                  @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @cheikhdou40
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @cheikhdou40
+/docs/                   @lina342434 @cheikhdou40 @Lucaju13 @cheikhdou40
+/tests/                  @lina342434 @cheikhdou40 @Lucaju13 @cheikhdou40
+/RENDU.md                @lina342434 @cheikhdou40 @Lucaju13 @cheikhdou40
