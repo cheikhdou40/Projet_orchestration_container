@@ -8,5 +8,5 @@
 |---|---|---|
 | @LOGIN_API | API | <nom prénom> |
 | @LOGIN_WORKER | Worker | <nom prénom> |
-| @LOGIN_INFRA | Plateforme | <nom prénom>  |
+| @Lucaju13 | Plateforme | Lucas Canjale Junior |
 | @cheikhdou40 | CI & Ops | Cheikh Dieng |
