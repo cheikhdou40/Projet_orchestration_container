@@ -3,7 +3,7 @@
 # Équipe de 3 : la même personne remplace @LOGIN_INFRA et @cheikhdou40.
 
 # Rôle 1 — API
-/api/                    @LOGIN_API
+/api/                    @lina342434
 
 # Rôle 2 — Worker
 /worker/                 @LOGIN_WORKER
